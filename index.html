@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title data-fr="Emanuel Tienka Dembélé — Cybersécurité &amp; développement web" data-en="Emanuel Tienka Dembélé — Cybersecurity &amp; web development">Emanuel Tienka Dembélé — Cybersécurité &amp; développement web</title>
+
+<meta name="description"
+      data-fr="Portfolio d'Emanuel Tienka Dembélé, étudiant en Licence 3 Génie informatique à l'Université Bazo. Cybersécurité, développement web et lutte contre le phishing au Mali."
+      data-en="Portfolio of Emanuel Tienka Dembélé, third-year Computer Engineering student at Université Bazo. Cybersecurity, web development and anti-phishing work in Mali.">
+
+<meta name="author" content="Emanuel Tienka Dembélé">
+<meta name="theme-color" content="#05070d">
+
+<link rel="canonical" href="https://ema2000623are.github.io/portfolio/">
+
+<!-- Open Graph : c'est ce bloc qui décide de l'aperçu affiché par
+     WhatsApp, LinkedIn, Facebook, Discord, Telegram, Signal... -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Emanuel Tienka Dembélé">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://ema2000623are.github.io/portfolio/">
+<meta property="og:title" content="Emanuel Tienka Dembélé — Cybersécurité &amp; développement web">
+<meta property="og:description" content="Étudiant en L3 Génie informatique à l'Université Bazo. Cybersécurité, développement web et lutte contre le phishing au Mali.">
+
+<!-- Image d'aperçu : 1200 × 630 px, format 1.91:1 attendu par tous les réseaux -->
+<meta property="og:image" content="https://ema2000623are.github.io/portfolio/assets/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Emanuel Tienka Dembélé — cybersécurité et développement web, Mali">
+
+<!-- Twitter / X : sans ces lignes, l'aperçu reste une simple carte texte -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Emanuel Tienka Dembélé — Cybersécurité &amp; développement web">
+<meta name="twitter:description" content="Étudiant en L3 Génie informatique à l'Université Bazo. Cybersécurité, développement web et lutte contre le phishing au Mali.">
+<meta name="twitter:image" content="https://ema2000623are.github.io/portfolio/assets/og.jpg">
+
+<!-- Favicon en SVG, aucune image à charger -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%2305070d'/%3E%3Ctext x='50' y='69' font-family='monospace' font-size='44' font-weight='bold' fill='%2322d3ee' text-anchor='middle'%3EET%3C/text%3E%3C/svg%3E">
+
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+
+<body>
+<a class="skip-link" href="#main" data-fr="Aller au contenu" data-en="Skip to content">Aller au contenu</a>
+
+<div class="scroll-progress" aria-hidden="true"><span id="scroll-bar"></span></div>
+
+<!-- ============ NAVIGATION ============ -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top" aria-label="Retour en haut">
+      <span class="brand-mark">ET</span>
+      <span class="brand-text">Dembélé</span>
+    </a>
+
+    <nav class="nav-links" id="nav-links" aria-label="Navigation principale">
+      <a href="#about"    data-fr="Profil"    data-en="About">Profil</a>
+      <a href="#skills"   data-fr="Compétences" data-en="Skills">Compétences</a>
+      <a href="#projects" data-fr="Projets"   data-en="Projects">Projets</a>
+      <a href="#journey"  data-fr="Parcours"  data-en="Journey">Parcours</a>
+      <a href="#contact"  data-fr="Contact"   data-en="Contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="lang-btn" id="lang-btn" type="button" aria-label="Changer de langue / Switch language">
+        <span class="lang-current">EN</span>
+      </button>
+      <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="hero-grid">
+
+      <div class="hero-copy">
+        <p class="badge">
+          <span class="dot" aria-hidden="true"></span>
+          <span data-fr="Disponible pour un stage — Bamako, Mali"
+                data-en="Open to an internship — Bamako, Mali">Disponible pour un stage — Bamako, Mali</span>
+        </p>
+
+        <h1 class="hero-title">
+          <span class="hero-first">Emanuel Tienka</span>
+          <span class="hero-last grad">Dembélé</span>
+        </h1>
+
+        <p class="hero-role">
+          <span class="prompt" aria-hidden="true">&gt;</span>
+          <span id="typed" class="typed"></span><span class="caret" aria-hidden="true"></span>
+        </p>
+
+        <p class="hero-lead"
+           data-fr="Étudiant en Licence 3 Génie informatique à l'Université Bazo. Je construis des outils web utiles et je me spécialise en cybersécurité — en particulier la protection contre le phishing au Mali."
+           data-en="Third-year Computer Engineering student at Université Bazo. I build useful web tools and I am specialising in cybersecurity — especially anti-phishing protection in Mali.">
+          Étudiant en Licence 3 Génie informatique à l'Université Bazo. Je construis des outils web utiles et je me spécialise en cybersécurité — en particulier la protection contre le phishing au Mali.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">
+            <span data-fr="Voir mes projets" data-en="See my projects">Voir mes projets</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#contact">
+            <span data-fr="Me contacter" data-en="Get in touch">Me contacter</span>
+          </a>
+        </div>
+
+        <dl class="hero-meta">
+          <div>
+            <dt data-fr="Année" data-en="Year">Année</dt>
+            <dd>L3</dd>
+          </div>
+          <div>
+            <dt data-fr="Focus" data-en="Focus">Focus</dt>
+            <dd data-fr="Cybersécurité" data-en="Cybersecurity">Cybersécurité</dd>
+          </div>
+          <div>
+            <dt data-fr="Langues" data-en="Languages">Langues</dt>
+            <dd>FR · BM</dd>
+          </div>
+        </dl>
+      </div>
+
+      <!-- Terminal décoratif : met en scène le profil sans dépendre d'une image -->
+      <div class="hero-visual">
+        <div class="terminal spot">
+          <div class="terminal-bar">
+            <span class="tl tl-1"></span>
+            <span class="tl tl-2"></span>
+            <span class="tl tl-3"></span>
+            <em class="terminal-name">profil.sh</em>
+          </div>
+          <div class="terminal-body">
+<pre><code><span class="c-muted">$</span> whoami
+<span class="c-cyan">emanuel.tienka.dembele</span>
+
+<span class="c-muted">$</span> cat focus.txt
+<span class="c-violet">cybersecurity</span> · <span class="c-cyan">web development</span>
+
+<span class="c-muted">$</span> ls projets/
+maliPhish/   portfolio/
+
+<span class="c-muted">$</span> echo $OBJECTIF
+ingénieur en sécurité logicielle
+
+<span class="c-muted">$</span> <span class="c-cursor">█</span></code></pre>
+          </div>
+        </div>
+        <div class="hero-orbit" aria-hidden="true"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ PROFIL ============ -->
+  <section class="section" id="about">
+    <header class="section-head reveal">
+      <p class="kicker"><span>01</span> <span data-fr="Profil" data-en="About">Profil</span></p>
+      <h2 data-fr="Ce que je fais, et pourquoi" data-en="What I do, and why">Ce que je fais, et pourquoi</h2>
+    </header>
+
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p data-fr="Je suis Emanuel, étudiant en troisième année de Licence en Génie informatique. Mon intérêt est simple : comprendre comment les systèmes cèdent, puis comment les rendre plus solides."
+           data-en="I am Emanuel, a third-year Computer Engineering student. My interest is simple: understand how systems break, then make them harder to break.">
+          Je suis Emanuel, étudiant en troisième année de Licence en Génie informatique. Mon intérêt est simple : comprendre comment les systèmes cèdent, puis comment les rendre plus solides.
+        </p>
+        <p data-fr="Je code des sites et des applications sur mesure — HTML, CSS, JavaScript, Python, PHP — et j'applique cette même rigueur à la sécurité : hygiène réseau, analyse de menaces, sensibilisation des utilisateurs."
+           data-en="I build custom websites and applications — HTML, CSS, JavaScript, Python, PHP — and I apply the same rigour to security: network hygiene, threat analysis, user awareness.">
+          Je code des sites et des applications sur mesure — HTML, CSS, JavaScript, Python, PHP — et j'applique cette même rigueur à la sécurité : hygiène réseau, analyse de menaces, sensibilisation des utilisateurs.
+        </p>
+        <p data-fr="Mon projet de fin d'études, MaliPhish, attaque un problème concret et local : les arnaques par phishing qui visent les particuliers et les petites entreprises maliennes, notamment via le Mobile Money."
+           data-en="My graduation project, MaliPhish, targets a concrete local problem: phishing scams that hit individuals and small Malian businesses, most often through Mobile Money.">
+          Mon projet de fin d'études, MaliPhish, attaque un problème concret et local : les arnaques par phishing qui visent les particuliers et les petites entreprises maliennes, notamment via le Mobile Money.
+        </p>
+      </div>
+
+      <ul class="about-facts reveal">
+        <li>
+          <span class="fact-label" data-fr="Formation" data-en="Education">Formation</span>
+          <span class="fact-value" data-fr="Licence 3 · Génie informatique" data-en="BSc year 3 · Computer Engineering">Licence 3 · Génie informatique</span>
+        </li>
+        <li>
+          <span class="fact-label" data-fr="Université" data-en="University">Université</span>
+          <span class="fact-value">Université Bazo</span>
+        </li>
+        <li>
+          <span class="fact-label" data-fr="Localisation" data-en="Location">Localisation</span>
+          <span class="fact-value">Bamako, Mali</span>
+        </li>
+        <li>
+          <span class="fact-label" data-fr="Recherche" data-en="Looking for">Recherche</span>
+          <span class="fact-value" data-fr="Stage en développement / sécurité" data-en="Internship in development / security">Stage en développement / sécurité</span>
+        </li>
+        <li>
+          <span class="fact-label" data-fr="Langues parlées" data-en="Spoken languages">Langues parlées</span>
+          <span class="fact-value">Français · Bambara · <span data-fr="Anglais (apprentissage)" data-en="English (learning)">Anglais (apprentissage)</span></span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ COMPÉTENCES ============ -->
+  <section class="section" id="skills">
+    <header class="section-head reveal">
+      <p class="kicker"><span>02</span> <span data-fr="Compétences" data-en="Skills">Compétences</span></p>
+      <h2 data-fr="Ce que je maîtrise aujourd'hui" data-en="What I can do today">Ce que je maîtrise aujourd'hui</h2>
+      <p class="section-note" data-fr="Niveaux volontairement honnêtes : je préfère annoncer « notions » et progresser que promettre trop." data-en="Levels are deliberately honest: I would rather say “basics” and improve than overpromise.">
+        Niveaux volontairement honnêtes : je préfère annoncer « notions » et progresser que promettre trop.
+      </p>
+    </header>
+
+    <div class="skills-grid">
+
+      <article class="card spot reveal">
+        <h3 class="card-title">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6 2 12l6 6M16 6l6 6-6 6"/></svg>
+          <span data-fr="Langages &amp; web" data-en="Languages &amp; web">Langages &amp; web</span>
+        </h3>
+        <ul class="skill-list">
+          <li>
+            <div class="skill-head"><span>HTML5</span><em class="lvl">4/5</em></div>
+            <div class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+          </li>
+          <li>
+            <div class="skill-head"><span>CSS3</span><em class="lvl">4/5</em></div>
+            <div class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+          </li>
+          <li>
+            <div class="skill-head"><span>JavaScript</span><em class="lvl">3/5</em></div>
+            <div class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+          </li>
+          <li>
+            <div class="skill-head"><span>Python</span><em class="lvl">3/5</em></div>
+            <div class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+          </li>
+          <li>
+            <div class="skill-head"><span>PHP</span><em class="lvl">2/5</em></div>
+            <div class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+          </li>
+        </ul>
+      </article>
+
+      <article class="card spot reveal">
+        <h3 class="card-title">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 7l4-4M4 7l4 4M20 17H4M20 17l-4-4M20 17l-4 4"/></svg>
+          <span data-fr="Frameworks &amp; outils" data-en="Frameworks &amp; tools">Frameworks &amp; outils</span>
+        </h3>
+        <ul class="skill-list">
+          <li>
+            <div class="skill-head"><span>Django</span><em class="lvl">2/5</em></div>
+            <div class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+          </li>
+          <li>
+            <div class="skill-head"><span>Git / GitHub</span><em class="lvl">2/5</em></div>
+            <div class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+          </li>
+          <li>
+            <div class="skill-head"><span>SQL · SQLite</span><em class="lvl">2/5</em></div>
+            <div class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+          </li>
+          <li>
+            <div class="skill-head"><span>Linux / Bash</span><em class="lvl">2/5</em></div>
+            <div class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+          </li>
+          <li>
+            <div class="skill-head"><span>VS Code</span><em class="lvl">4/5</em></div>
+            <div class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+          </li>
+        </ul>
+      </article>
+
+      <article class="card spot reveal">
+        <h3 class="card-title">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v6M12 22v-6M2 12h6M22 12h-6"/><circle cx="12" cy="12" r="4"/></svg>
+          <span data-fr="Réseaux &amp; systèmes" data-en="Networks &amp; systems">Réseaux &amp; systèmes</span>
+        </h3>
+        <ul class="skill-list">
+          <li>
+            <div class="skill-head"><span data-fr="Modèle OSI / TCP-IP" data-en="OSI / TCP-IP model">Modèle OSI / TCP-IP</span><em class="lvl">3/5</em></div>
+            <div class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+          </li>
+          <li>
+            <div class="skill-head"><span data-fr="Adressage IP &amp; sous-réseaux" data-en="IP addressing &amp; subnets">Adressage IP &amp; sous-réseaux</span><em class="lvl">2/5</em></div>
+            <div class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+          </li>
+          <li>
+            <div class="skill-head"><span data-fr="Conception d'un réseau local" data-en="Designing a local network">Conception d'un réseau local</span><em class="lvl">2/5</em></div>
+            <div class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+          </li>
+          <li>
+            <div class="skill-head"><span>Cisco Packet Tracer</span><em class="lvl">2/5</em></div>
+            <div class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+          </li>
+          <li>
+            <div class="skill-head"><span data-fr="Maintenance &amp; dépannage PC" data-en="PC maintenance &amp; troubleshooting">Maintenance &amp; dépannage PC</span><em class="lvl">3/5</em></div>
+            <div class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+          </li>
+        </ul>
+      </article>
+
+      <article class="card spot reveal">
+        <h3 class="card-title">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg>
+          <span data-fr="Cybersécurité" data-en="Cybersecurity">Cybersécurité</span>
+        </h3>
+        <ul class="skill-list">
+          <li>
+            <div class="skill-head"><span data-fr="Fondamentaux (CIA, menaces)" data-en="Fundamentals (CIA, threats)">Fondamentaux (CIA, menaces)</span><em class="lvl">3/5</em></div>
+            <div class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+          </li>
+          <li>
+            <div class="skill-head"><span data-fr="Phishing &amp; ingénierie sociale" data-en="Phishing &amp; social engineering">Phishing &amp; ingénierie sociale</span><em class="lvl">3/5</em></div>
+            <div class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+          </li>
+          <li>
+            <div class="skill-head"><span data-fr="Hygiène numérique &amp; bonnes pratiques" data-en="Digital hygiene &amp; best practices">Hygiène numérique &amp; bonnes pratiques</span><em class="lvl">3/5</em></div>
+            <div class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+          </li>
+          <li>
+            <div class="skill-head"><span data-fr="OWASP Top 10 (notions)" data-en="OWASP Top 10 (basics)">OWASP Top 10 (notions)</span><em class="lvl">1/5</em></div>
+            <div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+          </li>
+          <li>
+            <div class="skill-head"><span data-fr="Pentest (en apprentissage)" data-en="Pentesting (learning)">Pentest (en apprentissage)</span><em class="lvl">1/5</em></div>
+            <div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+          </li>
+        </ul>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ PROJETS ============ -->
+  <section class="section" id="projects">
+    <header class="section-head reveal">
+      <p class="kicker"><span>03</span> <span data-fr="Projets" data-en="Projects">Projets</span></p>
+      <h2 data-fr="Ce que je construis" data-en="What I build">Ce que je construis</h2>
+    </header>
+
+    <div class="projects-grid">
+
+      <article class="project spot reveal">
+        <div class="project-top">
+          <span class="status status-live">
+            <span class="dot" aria-hidden="true"></span>
+            <span data-fr="En développement" data-en="In development">En développement</span>
+          </span>
+          <span class="project-index">01</span>
+        </div>
+        <h3>MaliPhish</h3>
+        <p data-fr="Système de protection contre le phishing pensé pour le Mali : détection légère, signalement communautaire et sensibilisation bilingue français / bambara. Priorité aux arnaques Mobile Money (Orange Money, Moov Money) et aux petites entreprises."
+           data-en="Anti-phishing protection designed for Mali: lightweight detection, community reporting and bilingual French / Bambara awareness content. Focus on Mobile Money scams (Orange Money, Moov Money) and small businesses.">
+          Système de protection contre le phishing pensé pour le Mali : détection légère, signalement communautaire et sensibilisation bilingue français / bambara. Priorité aux arnaques Mobile Money (Orange Money, Moov Money) et aux petites entreprises.
+        </p>
+        <ul class="tags">
+          <li>Django</li><li>Python</li><li>HTML / CSS</li><li>i18n</li>
+        </ul>
+        <p class="project-foot">
+          <span class="muted" data-fr="Projet de soutenance — dépôt public à venir" data-en="Graduation project — public repository coming">Projet de soutenance — dépôt public à venir</span>
+        </p>
+      </article>
+
+      <article class="project spot reveal">
+        <div class="project-top">
+          <span class="status status-done">
+            <span class="dot" aria-hidden="true"></span>
+            <span data-fr="Livré" data-en="Shipped">Livré</span>
+          </span>
+          <span class="project-index">02</span>
+        </div>
+        <h3 data-fr="Ce portfolio" data-en="This portfolio">Ce portfolio</h3>
+        <p data-fr="Page unique écrite à la main, sans framework ni dépendance externe : elle s'affiche vite même avec une connexion instable, fonctionne hors ligne et reste lisible sur un petit écran."
+           data-en="A hand-written single page with no framework and no external dependency: it loads fast even on an unstable connection, works offline and stays readable on a small screen.">
+          Page unique écrite à la main, sans framework ni dépendance externe : elle s'affiche vite même avec une connexion instable, fonctionne hors ligne et reste lisible sur un petit écran.
+        </p>
+        <ul class="tags">
+          <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>GitHub Pages</li>
+        </ul>
+        <p class="project-foot">
+          <a href="https://github.com/ema2000623are/portfolio" target="_blank" rel="noopener">
+            <span data-fr="Voir le code" data-en="View the code">Voir le code</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+        </p>
+      </article>
+
+      <article class="project spot reveal project-next">
+        <div class="project-top">
+          <span class="status status-plan">
+            <span class="dot" aria-hidden="true"></span>
+            <span data-fr="Prochain chantier" data-en="Next up">Prochain chantier</span>
+          </span>
+          <span class="project-index">03</span>
+        </div>
+        <h3 data-fr="Laboratoire sécurité" data-en="Security lab">Laboratoire sécurité</h3>
+        <p data-fr="Environnement d'entraînement personnel : machines virtuelles, exercices réseau, notes de pentest et veille sur les menaces qui touchent réellement l'Afrique de l'Ouest."
+           data-en="A personal training environment: virtual machines, network exercises, pentest notes and monitoring of the threats that actually affect West Africa.">
+          Environnement d'entraînement personnel : machines virtuelles, exercices réseau, notes de pentest et veille sur les menaces qui touchent réellement l'Afrique de l'Ouest.
+        </p>
+        <ul class="tags">
+          <li>Linux</li><li>Réseau</li><li>Pentest</li><li data-fr="Veille" data-en="Monitoring">Veille</li>
+        </ul>
+        <p class="project-foot">
+          <span class="muted" data-fr="En préparation" data-en="In preparation">En préparation</span>
+        </p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ PARCOURS ============ -->
+  <section class="section" id="journey">
+    <header class="section-head reveal">
+      <p class="kicker"><span>04</span> <span data-fr="Parcours" data-en="Journey">Parcours</span></p>
+      <h2 data-fr="Où j'en suis, où je vais" data-en="Where I am, where I go">Où j'en suis, où je vais</h2>
+    </header>
+
+    <ol class="timeline">
+      <li class="reveal">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <p class="tl-when" data-fr="Aujourd'hui" data-en="Today">Aujourd'hui</p>
+        <h3 data-fr="Licence 3 · Génie informatique" data-en="BSc year 3 · Computer Engineering">Licence 3 · Génie informatique</h3>
+        <p data-fr="Université Bazo. Approfondissement des réseaux, du développement web et des bases de la sécurité logicielle. Préparation de la soutenance autour de MaliPhish."
+           data-en="Université Bazo. Deepening my knowledge of networks, web development and software security fundamentals. Preparing my graduation defence around MaliPhish.">
+          Université Bazo. Approfondissement des réseaux, du développement web et des bases de la sécurité logicielle. Préparation de la soutenance autour de MaliPhish.
+        </p>
+      </li>
+      <li class="reveal">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <p class="tl-when" data-fr="Prochaine étape" data-en="Next step">Prochaine étape</p>
+        <h3 data-fr="Certifications &amp; pratique en laboratoire" data-en="Certifications &amp; hands-on practice">Certifications &amp; pratique en laboratoire</h3>
+        <p data-fr="Consolider la sécurité offensive et défensive par la pratique : exercices guidés, challenges, environnements virtualisés — puis une certification reconnue (type eJPT ou Security+)."
+           data-en="Consolidating offensive and defensive security through practice: guided exercises, challenges, virtual environments — then a recognised certification (eJPT or Security+).">
+          Consolider la sécurité offensive et défensive par la pratique : exercices guidés, challenges, environnements virtualisés — puis une certification reconnue (type eJPT ou Security+).
+        </p>
+      </li>
+      <li class="reveal">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <p class="tl-when" data-fr="Objectif long terme" data-en="Long-term goal">Objectif long terme</p>
+        <h3 data-fr="Ingénierie en sécurité des logiciels" data-en="Software security engineering">Ingénierie en sécurité des logiciels</h3>
+        <p data-fr="Concevoir et déployer des systèmes sûrs pour les entreprises africaines, puis intégrer l'IA de façon utile et maîtrisée dans leurs outils du quotidien."
+           data-en="Design and deploy secure systems for African businesses, then bring AI into their daily tools in a useful and controlled way.">
+          Concevoir et déployer des systèmes sûrs pour les entreprises africaines, puis intégrer l'IA de façon utile et maîtrisée dans leurs outils du quotidien.
+        </p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section" id="contact">
+    <div class="contact-card reveal">
+      <p class="kicker"><span>05</span> <span data-fr="Contact" data-en="Contact">Contact</span></p>
+      <h2 data-fr="Travaillons ensemble" data-en="Let's work together">Travaillons ensemble</h2>
+      <p class="contact-lead"
+         data-fr="Un stage, un site à construire, un parc informatique à sécuriser ? Écris-moi directement — pas de formulaire, un e-mail suffit."
+         data-en="An internship, a website to build, a computer park to secure? Write to me directly — no form, an email is enough.">
+        Un stage, un site à construire, un parc informatique à sécuriser ? Écris-moi directement — pas de formulaire, un e-mail suffit.
+      </p>
+
+      <div class="contact-actions">
+        <a class="btn btn-primary btn-lg" href="mailto:emadembele56@gmail.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z"/><path d="m3 7 9 6 9-6"/></svg>
+          <span>emadembele56@gmail.com</span>
+        </a>
+      </div>
+
+      <ul class="socials">
+        <li>
+          <a href="https://github.com/ema2000623are" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.5-4-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 4.5-1.4 4.5-5a4 4 0 0 0-1.1-2.8 3.7 3.7 0 0 0-.1-2.8s-.9-.3-3 1.1a10.4 10.4 0 0 0-5.6 0C6.1 4.6 5.2 4.9 5.2 4.9a3.7 3.7 0 0 0-.1 2.8A4 4 0 0 0 4 10.5c0 3.6 1.7 4.7 4.5 5-.6.6-.6 1.2-.5 2V21"/></svg>
+            GitHub
+          </a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/in/emanuel-tienka-dembele-744836385/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v11M4 5v.01M10 20V9M10 14a4 4 0 0 1 8 0v6"/></svg>
+            LinkedIn
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>
+    <span>&copy; <span id="year">2026</span> Emanuel Tienka Dembélé</span>
+    <span class="sep" aria-hidden="true">·</span>
+    <span data-fr="Écrit à la main en HTML, CSS et JavaScript" data-en="Hand-written in HTML, CSS and JavaScript">Écrit à la main en HTML, CSS et JavaScript</span>
+  </p>
+  <a class="to-top" href="#top" aria-label="Revenir en haut">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </a>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

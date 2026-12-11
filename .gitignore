@@ -1,0 +1,14 @@
+# Fichiers de travail locaux : jamais publiés sur GitHub
+GUIDE.local.md
+*.local.md
+*.local
+assets/og-source.html
+
+# Système
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Éditeurs
+.vscode/
+.idea/
