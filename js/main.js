@@ -72,10 +72,13 @@
     document.title = TITLES[lang];
 
     if (langBtn) {
-      langBtn.querySelector('.lang-current').textContent = lang === 'fr' ? 'EN' : 'FR';
+      var code = lang === 'fr' ? 'EN' : 'FR';
+      langBtn.querySelector('.lang-current').textContent = code;
+      // Le libellé visible (« EN ») doit être contenu dans le nom accessible,
+      // sinon les lecteurs d'écran et les audits d'accessibilité le signalent.
       langBtn.setAttribute(
         'aria-label',
-        lang === 'fr' ? 'Switch to English' : 'Passer en français'
+        code + (lang === 'fr' ? ' — passer en anglais' : ' — switch to French')
       );
     }
   }
