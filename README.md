@@ -1,8 +1,7 @@
 # Portfolio — Emanuel Tienka Dembélé
 
-Page personnelle unique, **bilingue français / anglais**, écrite à la main sans framework ni
-dépendance externe. Thème sombre néon, entièrement en CSS : aucune image, aucune police distante,
-aucun CDN.
+Page personnelle unique, **bilingue français / anglais**. Thème sombre néon, entièrement en CSS :
+aucune image, aucune police distante, aucun CDN.
 
 **Site en ligne :** <https://ema2000623are.github.io/portfolio/>
 
