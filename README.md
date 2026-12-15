@@ -50,6 +50,10 @@ portfolio/
 │   └── main.js          → bascule FR/EN, animations, menu mobile
 ├── assets/
 │   └── og.jpg           → image d'aperçu pour les réseaux sociaux (1200 × 630)
+├── .well-known/
+│   └── security.txt     → canal de signalement standardisé
+├── SECURITY.md          → politique de sécurité et de divulgation
+├── robots.txt           → indexation ouverte aux moteurs de recherche
 ├── .nojekyll            → désactive le traitement Jekyll de GitHub Pages
 └── README.md
 ```
@@ -70,6 +74,15 @@ portfolio/
 - Contrastes vérifiés, `:focus-visible` visible sur tous les éléments interactifs.
 - Animations désactivées si le système demande `prefers-reduced-motion`.
 - Poids total ≈ 70 Ko de code ; aucune requête réseau tierce.
+
+## Sécurité
+
+- Content-Security-Policy stricte en `meta` : aucun script, style, image ou police distante.
+- Aucune dépendance externe, aucun cookie, aucune analyse d'audience.
+- Traductions rendues avec `textContent` (pas d'injection HTML), liens externes en
+  `rel="noopener noreferrer"`.
+- Signaler une vulnérabilité : voir [SECURITY.md](SECURITY.md) ou écrire à
+  <emadembele56@gmail.com>.
 
 ## Contact
 

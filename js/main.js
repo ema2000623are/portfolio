@@ -53,7 +53,9 @@
       } else if (el.tagName === 'TITLE') {
         el.textContent = value;
       } else {
-        el.innerHTML = value;
+        // textContent et non innerHTML : les traductions sont du texte pur,
+        // et un futur contenu dynamique ne pourra pas injecter de balises.
+        el.textContent = value;
       }
     });
 

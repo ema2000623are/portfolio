@@ -1,0 +1,5 @@
+Contact: mailto:emadembele56@gmail.com
+Expires: 2027-12-15T00:00:00.000Z
+Preferred-Languages: fr, en
+Canonical: https://ema2000623are.github.io/portfolio/.well-known/security.txt
+Policy: https://github.com/ema2000623are/portfolio/blob/main/SECURITY.md
